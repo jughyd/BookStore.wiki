@@ -1,0 +1,19 @@
+##MVC 1.0  
+* https://java.net/projects/mvc-spec/pages/Home
+* https://ozark.java.net/
+
+##Java Management API
+
+* Public feedback users@javaee-mgmt.java.net
+* JSR Page:https://www.jcp.org/en/jsr/detail?id=373
+* Document Archive:  https://java.net/projects/javaee-mgmt/downloads
+* http://jsr373example-kabir.rhcloud.com/
+* https://github.com/kabir/JSR-373-examples/tree/master/src/main/java/org/jboss/spec/jsr373/apiexample
+
+##Java Securty API
+
+* https://github.com/javaee-security-spec/javaee-security-proposals
+* Projects Page: https://java.net/projects/javaee-security-spec/pages/Home
+
+##CDI
+* CDI JSR https://www.jcp.org/en/jsr/detail?id=365
