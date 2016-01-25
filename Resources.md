@@ -17,3 +17,6 @@
 
 ##CDI
 * CDI JSR https://www.jcp.org/en/jsr/detail?id=365
+
+## Other links
+Complete summary of Java EE8 features: https://javaee8.zeef.com/arjan.tijms#block_12744
