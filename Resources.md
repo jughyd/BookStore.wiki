@@ -1,6 +1,7 @@
 ##MVC 1.0  
 * https://java.net/projects/mvc-spec/pages/Home
 * https://ozark.java.net/
+* https://github.com/mscharhag/java-ee-8-mvc/tree/master/getting-started
 
 ##Java Management API
 
