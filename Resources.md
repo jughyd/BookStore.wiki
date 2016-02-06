@@ -1,3 +1,7 @@
+
+##Setting up MVC BookStore
+* Install H2 plugin for Netbeans: https://kenai.com/projects/nbh2/pages/Install
+
 ##MVC 1.0  
 * https://java.net/projects/mvc-spec/pages/Home
 * https://ozark.java.net/
@@ -20,4 +24,4 @@
 * CDI JSR https://www.jcp.org/en/jsr/detail?id=365
 
 ## Other links
-Complete summary of Java EE8 features: https://javaee8.zeef.com/arjan.tijms#block_12744
+Complete summary of Java EE8 features: https://javaee8.zeef.com/arjan.tijms#block_
