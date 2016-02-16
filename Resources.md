@@ -1,6 +1,7 @@
 
 ##Setting up MVC BookStore
-* Install H2 plugin for Netbeans: https://kenai.com/projects/nbh2/pages/Install
+This plugin does not work and not required. Please remove if you have already added to Netbeans
+~~* Install H2 plugin for Netbeans: https://kenai.com/projects/nbh2/pages/Install~~
 
 ##MVC 1.0  
 * https://java.net/projects/mvc-spec/pages/Home
